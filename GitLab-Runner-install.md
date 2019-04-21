@@ -2,6 +2,8 @@
 
 https://docs.gitlab.com/runner/
 
+GitLab RunnerでCI/CDしてみる(前編)
+
 https://dev.classmethod.jp/ci/gitlab-runner-ci-cd-1/
 
 以下上記サイトを参考に実施
