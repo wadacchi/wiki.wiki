@@ -1,3 +1,5 @@
+[ansible repo](https://github.com/wadacchi/ansible)
+
 対象のサーバとansibleサーバを作成しておく。
 
 以下、ec2-userで実施
