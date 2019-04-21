@@ -25,3 +25,9 @@ ssh-copy-id -i ~/.ssh/id_rsa.pub ec2-user@52.197.182.235
 SSH接続確認
 
 `ansible all -m ping`
+
+ansible playbookのsyntax check
+`ansible-playbook playbook.yml --sysntax-check`
+
+ansible dry run
+`ansible-playbook playbook.yml --check`
