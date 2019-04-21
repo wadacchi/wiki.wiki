@@ -1,10 +1,10 @@
 # GitlabでrunnnerでCIするまで
 
-https://docs.gitlab.com/runner/
+[GitLab Runner Document](https://docs.gitlab.com/runner/)
 
-GitLab RunnerでCI/CDしてみる(前編)
+[GitLab CIでユニットテストを自動化する](https://techblog.nhn-techorus.com/archives/12531)
 
-https://dev.classmethod.jp/ci/gitlab-runner-ci-cd-1/
+[GitLab RunnerでCI/CDしてみる(前編)](https://dev.classmethod.jp/ci/gitlab-runner-ci-cd-1/)
 
 以下上記サイトを参考に実施
 
@@ -43,4 +43,5 @@ sudo /usr/local/bin/gitlab-runner register \
 全てEnterで登録
 
 ファイル等の詳細は以下リポジトリ参照
+
 http://gitlab.swada-region.com/swada/swada-test/tree/master
