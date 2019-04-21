@@ -1,1 +1,5 @@
 Welcome to the wiki wiki!
+
+* [GitLabサーバ構築](https://github.com/wadacchi/wiki/wiki/Gitlabサーバ構築%5BAWS%5D)
+
+* [GitLab Runner install](https://github.com/wadacchi/wiki/wiki/GitLab-Runner-install)
