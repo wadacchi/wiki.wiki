@@ -1,5 +1,7 @@
 # GitlabでrunnnerでCIするまで
 
+https://docs.gitlab.com/runner/
+
 https://dev.classmethod.jp/ci/gitlab-runner-ci-cd-1/
 
 以下上記サイトを参考に実施
