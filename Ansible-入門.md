@@ -18,6 +18,14 @@
 ```
 Host web
   HostName 52.197.182.235
+
+## sample
+# https://qiita.com/hitomatagi/items/9c21d53066c9c6e5357f
+#Host ec2_client01
+#  HostName 172.31.21.132
+#  Port 22
+#  User ec2-user
+#  IdentityFile ~/.ssh/ansible-key
 ```
 
 ## ec2構築時のキーではsshできないので、以下
