@@ -1,6 +1,6 @@
 対象のサーバとansibleサーバを作成しておく。
 
-# ec2-userで実施
+以下、ec2-userで実施
 
 `vi hosts`
 
@@ -23,4 +23,5 @@ ssh-copy-id -i ~/.ssh/id_rsa.pub ec2-user@52.197.182.235
 ```
 
 SSH接続確認
+
 `ansible all -m ping`
