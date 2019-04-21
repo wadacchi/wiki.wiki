@@ -1,0 +1,26 @@
+対象のサーバとansibleサーバを作成しておく。
+
+# ec2-userで実施
+
+`vi hosts`
+
+```
+[web]
+52.197.182.235
+```
+
+`vi .ssh/config`
+
+```
+Host web
+  HostName 52.197.182.235
+```
+
+ec2構築時のキーではsshできないので、以下
+```
+ssh-keygen -t rsa
+ssh-copy-id -i ~/.ssh/id_rsa.pub ec2-user@52.197.182.235
+```
+
+SSH接続確認
+`ansible all -m ping`
