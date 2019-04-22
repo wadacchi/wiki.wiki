@@ -4,3 +4,5 @@
 * [Amazon VPC IPアドレス設計レシピ](https://dev.classmethod.jp/cloud/aws/vpc-cidr/)
 
 * [第4回　ネットワークを構築するんだ! 今日は](https://gihyo.jp/admin/serial/01/awscli_diary/0004)
+
+* [AWSのネットワーク設計をサボらないでちゃんとやる](https://qiita.com/nisshiee/items/df4261132ec686964605)
