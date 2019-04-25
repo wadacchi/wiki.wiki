@@ -47,3 +47,15 @@ ssh-copy-id -i ~/.ssh/id_rsa.pub ec2-user@52.197.182.235
 ## ansible dry run
 
 `ansible-playbook playbook.yml --check`
+
+## 環境別inventoryファイル作成
+
+prod --
+      - playbook.yml
+      - hosts
+
+sag  --
+      - playbook.yml
+      - hosts
+
+`ansible-playbook -i stg stg/playbook.yml --check`
