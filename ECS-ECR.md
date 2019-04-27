@@ -1,4 +1,7 @@
 
+[Docker hub AmazonLinux[公式]](https://hub.docker.com/_/amazonlinux)
+
+
 1. 
 
 ECRでリポジトリの作成
@@ -30,7 +33,12 @@ aws configで作成したIAMのキーを登録
 [ec2-user@ip-172-31-21-171 ~]$ aws configure
 AWS Access Key ID [None]: ****************
 AWS Secret Access Key [None]: ****************
-Default region name [None]: ap-northeast-1a
+Default region name [None]: ap-northeast-1
 Default output format [None]: json
 ```
+
+5.
+
+$(aws ecr get-login --no-include-email --region ap-northeast-1)
+docker build -t swada-test-01 .
 
