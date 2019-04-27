@@ -1,3 +1,4 @@
+## ECRでリポジトリ登録
 
 [Docker hub AmazonLinux[公式]](https://hub.docker.com/_/amazonlinux)
 
@@ -56,3 +57,7 @@ docker tag swada-test-01:latest 042040773565.dkr.ecr.ap-northeast-1.amazonaws.co
 docker push 042040773565.dkr.ecr.ap-northeast-1.amazonaws.com/swada-test-01:latest
 
 ```
+
+## ECSでクラスター、サービス作成
+
+
