@@ -58,6 +58,16 @@ docker push 042040773565.dkr.ecr.ap-northeast-1.amazonaws.com/swada-test-01:late
 
 ```
 
-## ECSでクラスター、サービス作成
+6. 動作確認
 
+```
+docker run -p 80:80 swada-test-01
+```
+
+以下、無視できる。EC2インスタンスのpublicIPでブラウザ確認。
+```
+AH00558: httpd: Could not reliably determine the server's fully qualified domain name, using 172.17.0.2. Set the 'ServerName' directive globally to suppress this message
+```
+
+## ECSでクラスター、サービス作成
 
