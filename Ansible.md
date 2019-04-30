@@ -51,12 +51,19 @@ ssh-copy-id -i ~/.ssh/id_rsa.pub ec2-user@52.197.182.235
 ## 環境別inventoryファイル作成
 
 prod --
-      - playbook.yml
+      - file/
+      - tasks/playbook.yml
       - hosts
+      - roles/
+      - vars/vars.yml
+
 
 sag  --
-      - playbook.yml
+      - file/
+      - tasks/playbook.yml
       - hosts
+      - roles/
+      - vars/vars.yml
 
 ## ansible実行コマンド
 
