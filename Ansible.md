@@ -58,4 +58,25 @@ sag  --
       - playbook.yml
       - hosts
 
-`ansible-playbook -i stg stg/playbook.yml --check`
+## ansible実行コマンド
+
+`sh deploy.sh --help`
+
+```
+Options:
+  command:
+
+   "Prod : sh deploy.sh prod --deploy"
+   "Prod DryRun: sh deploy.sh prod --dry"
+
+   "Stg : sh deploy.sh stg --deploy"
+   "Stg DryRun: sh deploy.sh stg --dry"
+
+argument:
+
+  stg
+  prod
+
+  --dry        : DryRun
+  --deploy     : 本番デプロイ
+```
