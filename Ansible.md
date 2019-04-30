@@ -60,7 +60,7 @@ prod --
 ```
 
 ```
-sag  --
+stg  --
       - file/
       - tasks/playbook.yml
       - hosts
