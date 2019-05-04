@@ -6,6 +6,8 @@ Welcome to the wiki wiki!
 
 * [ECS/ECR](https://github.com/wadacchi/wiki/wiki/ECS-ECR)
 
+* [S3 Route53を使用したフェイルオーバー](https://github.com/wadacchi/wiki/wiki/S3-Route53を使用したフェイルオーバー)
+
 ## 構築
 
 * [GitLabサーバ構築](https://github.com/wadacchi/wiki/wiki/Gitlabサーバ構築%5BAWS%5D)
