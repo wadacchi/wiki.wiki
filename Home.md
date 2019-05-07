@@ -17,3 +17,5 @@ Welcome to the wiki wiki!
 ## Tool
 
 * [Ansible](https://github.com/wadacchi/wiki/wiki/Ansible)
+
+* [Terraform](https://github.com/wadacchi/wiki/wiki/Terraform)
