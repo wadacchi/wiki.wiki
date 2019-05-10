@@ -3,19 +3,13 @@
 [Docker hub AmazonLinux[公式]](https://hub.docker.com/_/amazonlinux)
 
 
-1. 
+1. ECRでリポジトリの作成
 
-ECRでリポジトリの作成
-
-2.
-
-AWS CLI が使用できるようにツールをインストール
+2. AWS CLI が使用できるようにツールをインストール
 
 * [AWS CLI install](https://docs.aws.amazon.com/ja_jp/streams/latest/dev/kinesis-tutorial-cli-installation.html)
 
-3.
-
-IAMでECSで使用するユーザの作成、ECSの権限を付与する。
+3. IAMでECSで使用するユーザの作成、ECSの権限を付与する。
 
 ```
  AmazonEC2FullAccess
@@ -24,11 +18,9 @@ IAMでECSで使用するユーザの作成、ECSの権限を付与する。
  AmazonECS_FullAccess
 ```
 
-4.
+4. aws configで作成したIAMのキーを登録
 
 * [AWS config](https://docs.aws.amazon.com/ja_jp/cli/latest/userguide/cli-chap-configure.html)
-
-aws configで作成したIAMのキーを登録
 
 ```
 [ec2-user@ip-172-31-21-171 ~]$ aws configure
@@ -38,9 +30,8 @@ Default region name [None]: ap-northeast-1
 Default output format [None]: json
 ```
 
-5.
+5. 以下、ECRチュートリアルそのまま。
 
-以下、ECRチュートリアルそのまま。
 ```
 レジストリに対する Docker クライアントの認証に使用するログインコマンドを取得します。
 macOS または Linux システムの場合は、AWS CLI を使用します。
@@ -71,3 +62,6 @@ AH00558: httpd: Could not reliably determine the server's fully qualified domain
 
 ## ECSでクラスター、サービス作成
 
+* [AWS】DockerイメージをECRヘデプロイするCI環境をCodePipelineで構築する【Docker】](https://yoshinori-satoh.com/ci_by_codepipeline_on_aws/)
+
+* [ECS+ECR環境でDockerコンテナをデプロイする](https://qiita.com/furu8ma/items/6dcf596ee67780e8807f)
