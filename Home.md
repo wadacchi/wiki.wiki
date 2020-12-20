@@ -8,6 +8,8 @@ Welcome to the wiki wiki!
 
 * [S3 Route53を使用したフェイルオーバー](https://github.com/wadacchi/wiki/wiki/S3-Route53を使用したフェイルオーバー)
 
+* [wordpress環境構築](https://github.com/wadacchi/wiki/wiki/wordpress%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
+
 ## 構築
 
 * [GitLabサーバ構築](https://github.com/wadacchi/wiki/wiki/Gitlabサーバ構築%5BAWS%5D)
